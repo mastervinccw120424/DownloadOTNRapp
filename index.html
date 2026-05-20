@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTNR APP Download Portal</title>
+    <style>
+        :root {
+            --primary-color: #3b82f6;
+            --primary-hover: #2563eb;
+            --bg-color: #0f172a;
+            --text-color: #f8fafc;
+            --card-bg: rgba(255, 255, 255, 0.03);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(-45deg, #0f172a, #1e293b, #0f172a, #111827);
+            background-size: 400% 400%;
+            animation: gradientBG 20s ease infinite;
+            color: var(--text-color);
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            text-align: center;
+            padding: 2rem;
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+            width: 90%;
+            max-width: 500px;
+            margin: 20px;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        p {
+            margin-bottom: 30px;
+            color: #94a3b8;
+            line-height: 1.5;
+        }
+
+        .download-button {
+            display: inline-block;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: 600;
+            color: #fff;
+            background-color: var(--primary-color);
+            border: none;
+            border-radius: 8px;
+            text-decoration: none;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.3s ease;
+        }
+
+        .download-button:hover {
+            background-color: var(--primary-hover);
+            transform: translateY(-2px);
+        }
+
+        .instructions {
+            margin-top: 40px;
+            text-align: left;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 30px;
+        }
+
+        .instructions h2 {
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            color: #fff;
+            text-align: center;
+        }
+
+        .step {
+            margin-bottom: 40px;
+        }
+
+        .step h3 {
+            color: var(--primary-color);
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .step p {
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .step img {
+            width: 100%;
+            max-width: 320px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: block;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 480px) {
+            h1 { font-size: 1.5rem; }
+            .download-button { width: 100%; box-sizing: border-box; }
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>OTNR APP</h1>
+        <p>One Take No Retake<br>Download the latest version of the app below.</p>
+        
+        <!-- IMPORTANT: Update the href with the actual path to your file -->
+        <a href="OTNR LET Reviewer.apk" download="OTNR LET Reviewer.apk" class="download-button">
+            Download OTNR APP
+        </a>
+
+        <section class="instructions">
+            <h2>Installation Guide</h2>
+            <div class="step">
+                <h3>Step 1</h3>
+                <p>If you see an "Unsafe app blocked" warning, click on <strong>More details</strong>.</p>
+                <img src="step1.jpg" alt="Step 1: Click More details">
+            </div>
+            <div class="step">
+                <h3>Step 2</h3>
+                <p>Click on <strong>Install anyway</strong> to proceed with the installation.</p>
+                <img src="step2.jpg" alt="Step 2: Click Install anyway">
+            </div>
+            <div class="step">
+                <h3>Step 3</h3>
+                <p>When prompted to send the app for a security check, select <strong>Don't send</strong>.</p>
+                <img src="step3.jpg" alt="Step 3: Click Don't send">
+            </div>
+        </section>
+    </main>
+</body>
+</html>
